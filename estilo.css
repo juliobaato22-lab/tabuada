@@ -1,0 +1,60 @@
+.topo{
+    border: 2px solid ;
+    border-radius: 25px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+     max-width: 500px;
+    margin-left: auto ;
+    margin-right: auto;
+    background-color: rgba(255, 255, 255, 0.932);
+    box-shadow: 15px 10px 10px black;
+
+
+}
+.caixa{
+     border: 2px solid ;
+    border-radius: 32px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    max-width: 800px;
+    margin-left: auto ;
+    margin-right: auto;
+    background-color: rgb(253, 253, 253);
+    box-shadow: 15px 10px 10px black;
+}
+.cp{
+    background: teal;
+
+}
+#resultado {
+  display: grid;
+  grid-template-rows: repeat(10, auto); 
+  grid-auto-flow: column;             
+  gap: 10px;                          
+  margin-top: 20px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#numero {
+  padding: 10px 15px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  background: teal;
+  color: white;
+  font-size: 16px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+  
+}
